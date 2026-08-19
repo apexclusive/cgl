@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CGL Chirurgie | Moderne Chirurgische Praxis</title>
+    <meta
+      name="description"
+      content="Chirurgische Gemeinschaftspraxis Limburg – moderne, individuelle und hochwertige Versorgung mit Fokus auf Präzision, Sicherheit und Vertrauen."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="intro-overlay" aria-hidden="true">
+      <div class="intro-bg"></div>
+      <div class="intro-center">
+        <div class="intro-brand-wrap">
+          <div class="intro-name" aria-label="CGL Chirurgie">
+            <span class="letter c">C</span>
+            <span class="letter g">G</span>
+            <span class="letter l">L</span>
+          </div>
+          <div class="intro-tagline" aria-label="Chirurgische Praxis">
+            <span>Präzision.</span>
+            <span>Kompetenz.</span>
+            <span>Vertrauen.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a class="chat-fab" href="https://wa.me/3216585958" target="_blank" rel="noopener" aria-label="Open WhatsApp chat">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16 2.8C8.6 2.8 2.6 8.5 2.6 15.8c0 2.7.8 5.2 2.2 7.4L2.8 29l6.2-2c2.1 1.2 4.4 1.8 6.9 1.8 7.4 0 13.4-5.7 13.4-13s-6-13-13.3-13Zm0 23.4c-2.1 0-4.2-.6-6.1-1.7l-.4-.3-3.7 1.2 1.2-3.6-.3-.4c-1.4-2-2.1-4.3-2.1-6.8 0-6.2 5.1-11.3 11.3-11.3 6.2 0 11.3 5.1 11.3 11.3 0 6.2-5.1 11.3-11.3 11.3Zm6.3-8.4c-.3-.2-1.9-.9-2.2-1.1-.3-.2-.5-.2-.7.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.1-1.5-.5-2.8-1.7-1-1-1.7-2.2-1.9-2.6-.2-.3 0-.5.2-.7.2-.2.3-.5.5-.7.2-.2.2-.4.3-.7.1-.2 0-.5 0-.7-.1-.2-.7-1.8-.9-2.4-.2-.5-.4-.4-.7-.4h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 3 0 1.8 1.2 3.5 1.4 3.8.2.3 2.5 3.9 6.2 5.3.9.4 1.6.6 2.1.8.9.3 1.7.3 2.4.2.7-.1 2.1-.9 2.4-1.8.3-.9.3-1.7.2-1.8-.1-.2-.3-.3-.7-.5Z"/>
+      </svg>
+    </a>
+
+    <button class="chat-trigger" type="button" aria-label="Open demo chat">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v6A2.5 2.5 0 0 1 17.5 15H10l-4.5 4v-4.5A2.5 2.5 0 0 1 4 12.5v-6Zm2.5-.5a.5.5 0 0 0-.5.5v6c0 .28.22.5.5.5h.5v2.5L9.9 13h7.6a.5.5 0 0 0 .5-.5v-6a.5.5 0 0 0-.5-.5h-11Z"/>
+      </svg>
+    </button>
+
+    <div class="chat-demo" aria-label="AI chat assistant">
+      <div class="chat-header">
+        <div class="chat-header-title">chat</div>
+        <span class="chat-status">online</span>
+      </div>
+
+      <div class="chat-body">
+        <div class="chat-message bot">
+          <span>Hallo, wir helfen Ihnen gerne bei Ihrer Beratung und dem passenden Behandlungsplan.</span>
+        </div>
+        <div class="chat-message user">
+          <span>Ich möchte eine sichere, natürliche Lösung.</span>
+        </div>
+        <div class="chat-message bot">
+          <span>Perfect — wir empfehlen Ihnen ein individuelles Vorgehen mit persönlicher Beratung.</span>
+        </div>
+      </div>
+
+      <form class="chat-form" id="demo-chat-form">
+        <input id="demo-chat-input" type="text" placeholder="Stellen Sie Ihre Frage..." aria-label="Stellen Sie Ihre Frage" />
+        <button type="submit" aria-label="Nachricht senden">Senden</button>
+      </form>
+    </div>
+
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a href="#top" class="brand" aria-label="CGL Chirurgie home">
+          <span class="brand-mark">C</span>
+          <span class="brand-text">
+            <strong>CGL CHIRURGIE</strong>
+            <small data-i18n="brandLabel">Chirurgische Praxis</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#treatments" data-i18n="navTreatments">Leistungen</a>
+          <a href="#why-us" data-i18n="navWhy">Warum wir</a>
+          <a href="#process" data-i18n="navProcess">Vorgehen</a>
+          <a href="#results" data-i18n="navResults">Ergebnisse</a>
+          <a href="#contact" data-i18n="navContact">Kontakt</a>
+        </nav>
+
+        <div class="nav-actions">
+          <div class="lang-switch" aria-label="Language selector">
+            <button type="button" class="lang-btn active" data-lang="de">DE</button>
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+          </div>
+          <a class="text-link" href="tel:+496123456789">+49 6123 45 67 89</a>
+          <a class="button button-primary" href="#contact" data-i18n="ctaHeader">Termin</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <span class="eyebrow" data-i18n="heroEyebrow">Für eine sichere, natürliche Versorgung</span>
+            <h1>
+              <span data-i18n="heroLine1">Ambulante Chirurgie.</span>
+              <span data-i18n="heroLine2">Präzision.</span>
+              <span data-i18n="heroLine3">Vertrauen.</span>
+            </h1>
+            <p data-i18n="heroText">
+              Die Chirurgische Gemeinschaftspraxis Limburg verbindet moderne Diagnostik,
+              fachliche Kompetenz und eine persönliche Betreuung für sichere, individuelle Lösungen.
+            </p>
+
+            <div class="hero-badges" aria-label="Sales advantages">
+              <span>Persönliche Beratung</span>
+              <span>Moderne Technik</span>
+              <span>Direkte Betreuung</span>
+            </div>
+
+            <div class="hero-actions">
+              <a class="button button-primary blink" href="#contact" data-i18n="heroCtaPrimary">Termin vereinbaren</a>
+              <a class="button button-secondary" href="#treatments" data-i18n="heroCtaSecondary">Leistungen ansehen</a>
+            </div>
+
+            <div class="hero-trust">
+              <div>
+                <strong>15+</strong>
+                <span data-i18n="trustYears">Jahre Erfahrung</span>
+              </div>
+              <div>
+                <strong>10.000+</strong>
+                <span data-i18n="trustPatients">Betreuungsfälle</span>
+              </div>
+              <div>
+                <strong>4.9/5</strong>
+                <span data-i18n="trustReviews">Patientenbewertung</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="treatments reveal" id="treatments">
+        <div class="container section-heading">
+          <div>
+            <span class="eyebrow" data-i18n="treatmentsEyebrow">Leistungen</span>
+            <h2 data-i18n="treatmentsTitle">Individuelle, verantwortungsvolle Medizin.</h2>
+          </div>
+          <a class="button button-secondary" href="#contact" data-i18n="treatmentsButton">Beratung anfragen</a>
+        </div>
+
+        <div class="container treatments-grid">
+          <article class="treatment-card accent-teal">
+            <div class="icon-wrap">✦</div>
+            <h3 data-i18n="treat1Title">Hand- &amp; Fußchirurgie</h3>
+            <p data-i18n="treat1Text">Diagnostik und Behandlung von Schmerzen, Verletzungen und Erkrankungen mit präziser, individueller Versorgung.</p>
+            <a href="#contact" data-i18n="treatLink">Mehr erfahren</a>
+          </article>
+
+          <article class="treatment-card accent-gold">
+            <div class="icon-wrap">✦</div>
+            <h3 data-i18n="treat2Title">Ambulante Operationen</h3>
+            <p data-i18n="treat2Text">Sichere Eingriffe in modernen Praxisräumen – mit klarer Betreuung und kurzen Wegen.</p>
+            <a href="#contact" data-i18n="treatLink">Mehr erfahren</a>
+          </article>
+
+          <article class="treatment-card accent-rose">
+            <div class="icon-wrap">✦</div>
+            <h3 data-i18n="treat3Title">Unfallchirurgie</h3>
+            <p data-i18n="treat3Text">Umfangreiche Versorgung bei Verletzungen, Wunden und akuten Beschwerden mit kurzer Vorlaufzeit.</p>
+            <a href="#contact" data-i18n="treatLink">Mehr erfahren</a>
+          </article>
+
+          <article class="treatment-card accent-sand">
+            <div class="icon-wrap">✦</div>
+            <h3 data-i18n="treat4Title">Wundversorgung</h3>
+            <p data-i18n="treat4Text">Professionelle Behandlung und Begleitung von Wunden, Infektionen und nach operativen Eingriffen.</p>
+            <a href="#contact" data-i18n="treatLink">Mehr erfahren</a>
+          </article>
+
+          <article class="treatment-card accent-mint">
+            <div class="icon-wrap">✦</div>
+            <h3 data-i18n="treat5Title">Diagnostik</h3>
+            <p data-i18n="treat5Text">Gründliche Untersuchung, individuelle Bewertung und klare Therapieempfehlung.</p>
+            <a href="#contact" data-i18n="treatLink">Mehr erfahren</a>
+          </article>
+
+          <article class="treatment-card accent-forest">
+            <div class="icon-wrap">✦</div>
+            <h3 data-i18n="treat6Title">Nachsorge</h3>
+            <p data-i18n="treat6Text">Persönliche Begleitung während der Heilung mit transparenten Schritten und verständlicher Kommunikation.</p>
+            <a href="#contact" data-i18n="treatLink">Mehr erfahren</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="showcase reveal" id="why-us">
+        <div class="container showcase-grid">
+          <div class="showcase-column">
+            <div class="showcase-image">
+              <img
+                src="./team.jpg"
+                alt="Mediclinic team and patient experience"
+              />
+            </div>
+            <div class="floating-note">
+              <span class="label" data-i18n="expertiseLabel">Expertise</span>
+              <strong data-i18n="expertiseTitle">Ein Team, eine Vision</strong>
+            </div>
+          </div>
+
+          <div class="showcase-copy">
+            <span class="eyebrow" data-i18n="whyEyebrow">Warum CGL</span>
+            <h2 data-i18n="whyTitle">Zuverlässige Chirurgie mit klarer Kommunikation und persönlicher Betreuung.</h2>
+            <p data-i18n="whyText">
+              Für uns ist gute Behandlung mehr als ein Eingriff: Sie beginnt mit einem ruhigen Gespräch,
+              klarer Diagnostik und einer nachhaltigen Therapie, die zu Ihnen passt. Genau deshalb
+              verbinden wir fachliche Präzision mit einer menschlichen, verständlichen Betreuung.
+            </p>
+
+            <ul class="feature-list">
+              <li data-i18n="feature1">Individuelle Beratung und klare Behandlungsempfehlungen</li>
+              <li data-i18n="feature2">Moderne Technik und hochwertige Versorgung</li>
+              <li data-i18n="feature3">Persönliche Nachsorge und verständliche Begleitung</li>
+              <li data-i18n="feature4">Sicherheit, Vertraulichkeit und verantwortungsvolle Medizin</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="process reveal" id="process">
+        <div class="container">
+          <div class="section-heading centered">
+            <span class="eyebrow" data-i18n="processEyebrow">Unser Vorgehen</span>
+            <h2 data-i18n="processTitle">Von der Beratung bis zur Heilung.</h2>
+          </div>
+
+          <div class="steps-grid">
+            <article class="step-card">
+              <span class="step-index">01</span>
+              <h3 data-i18n="step1Title">Beratung</h3>
+              <p data-i18n="step1Text">Persönliches Gespräch zu Beschwerden, Zielen und den passenden medizinischen Optionen.</p>
+            </article>
+
+            <article class="step-card">
+              <span class="step-index">02</span>
+              <h3 data-i18n="step2Title">Diagnostik</h3>
+              <p data-i18n="step2Text">Umfangreiche Einschätzung mit klarer Erklärung von Verlauf, Risiken und Therapieplanung.</p>
+            </article>
+
+            <article class="step-card">
+              <span class="step-index">03</span>
+              <h3 data-i18n="step3Title">Nachsorge</h3>
+              <p data-i18n="step3Text">Kontrollen, individuelle Begleitung und eine sichere, nachhaltige Heilung.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="results reveal" id="results">
+        <div class="container section-heading">
+          <div>
+            <span class="eyebrow" data-i18n="resultsEyebrow">Ergebnisse</span>
+            <h2 data-i18n="resultsTitle">Präzision mit einem natürlichen Ergebnis.</h2>
+          </div>
+        </div>
+
+        <div class="container results-grid">
+          <article class="result-card large">
+            <div class="result-photo">
+              <img
+                src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80"
+                alt="Patient result"
+              />
+            </div>
+            <div class="result-content">
+              <span data-i18n="result1Tag">Behandlung</span>
+              <h3 data-i18n="result1Title">Sicher, klar und natürlich.</h3>
+            </div>
+          </article>
+
+          <article class="result-card">
+            <div class="result-photo">
+              <img
+                src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=80"
+                alt="Patient portrait"
+              />
+            </div>
+            <div class="result-content">
+              <span data-i18n="result2Tag">Beratung</span>
+              <h3 data-i18n="result2Title">Individuell und nachvollziehbar</h3>
+            </div>
+          </article>
+
+          <article class="result-card">
+            <div class="result-photo">
+              <img
+                src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=800&q=80"
+                alt="Medical consultation"
+              />
+            </div>
+            <div class="result-content">
+              <span data-i18n="result3Tag">Nachsorge</span>
+              <h3 data-i18n="result3Title">Fokus auf Sicherheit und Heilung</h3>
+            </div>
+          </article>
+        </div>
+
+        <div class="container testimonials">
+          <article class="testimonial">
+            <p data-i18n="quote1">“Die Betreuung war sehr professionell, verständlich und ruhig. Ich fühlte mich ernst genommen und das Ergebnis war exakt so, wie ich es mir vorgestellt habe.”</p>
+            <div>
+              <strong data-i18n="quote1Name">Anna</strong>
+              <span data-i18n="quote1Type">Handchirurgie</span>
+            </div>
+          </article>
+
+          <article class="testimonial">
+            <p data-i18n="quote2">“Alles war transparent und gut erklärt. Die Nachsorge war hervorragend und die Heilung verlief sehr stabil.”</p>
+            <div>
+              <strong data-i18n="quote2Name">Martin</strong>
+              <span data-i18n="quote2Type">Ambulante OP</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="faq reveal">
+        <div class="container faq-shell">
+          <div class="faq-intro">
+            <span class="eyebrow" data-i18n="faqEyebrow">Veelgestelde vragen</span>
+            <h2 data-i18n="faqTitle">Alles wat u moet weten.</h2>
+            <p data-i18n="faqText">We geven u een helder, transparant overzicht van onze aanpak en planning.</p>
+          </div>
+
+          <div class="faq-list" aria-label="FAQ list">
+            <div class="faq-item active">
+              <button type="button" class="faq-question" data-i18n="faqQ1">Hoe werkt een eerste consultatie?</button>
+              <div class="faq-answer">
+                <p data-i18n="faqA1">Tijdens het eerste consult bespreken we uw wensen, uw medische achtergrond en het meest geschikte behandelplan. Vervolgens krijgt u een duidelijke uitleg van het traject, timing en verwachtingen.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" data-i18n="faqQ2">Is er een wachttijd voor een behandeling?</button>
+              <div class="faq-answer">
+                <p data-i18n="faqA2">De wachttijd varieert per behandeling en planning. Wij streven naar een snelle en zorgvuldige planning, afgestemd op uw wensen en beschikbaarheid.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" data-i18n="faqQ3">Hoe veilig zijn de behandelingen?</button>
+              <div class="faq-answer">
+                <p data-i18n="faqA3">Alle behandelingen gebeuren onder medisch toezicht, volgens strenge kwaliteits- en veiligheidsnormen. Uw gezondheid en comfort staan altijd voorop.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section reveal" id="contact">
+        <div class="container cta-shell">
+          <div class="cta-copy">
+            <span class="eyebrow" data-i18n="contactEyebrow">Termin vereinbaren</span>
+            <h2 data-i18n="contactTitle">Ihre Beschwerden brauchen eine persönliche, fachliche Lösung.</h2>
+            <p data-i18n="contactText">Unser Team berät Sie gern zu Behandlung, Ablauf und individueller Versorgung ohne Vorurteile.</p>
+            <div class="contact-list">
+              <a href="tel:+496123456789">+49 6123 45 67 89</a>
+              <a href="mailto:info@chirurgische-praxis.net">info@chirurgische-praxis.net</a>
+            </div>
+          </div>
+
+          <form class="consult-form">
+            <label>
+              <span data-i18n="formName">Name</span>
+              <input type="text" name="name" data-i18n-placeholder="formNamePlaceholder" placeholder="Ihr Name" />
+            </label>
+            <label>
+              <span data-i18n="formEmail">E-Mail</span>
+              <input type="email" name="email" data-i18n-placeholder="formEmailPlaceholder" placeholder="ihre@email.de" />
+            </label>
+            <label>
+              <span data-i18n="formTreatment">Leistung</span>
+              <select name="treatment">
+                <option data-i18n="option1">Hand- und Fußchirurgie</option>
+                <option data-i18n="option2">Ambulante Operationen</option>
+                <option data-i18n="option3">Unfallchirurgie</option>
+                <option data-i18n="option4">Wundversorgung</option>
+              </select>
+            </label>
+            <button type="submit" class="button button-primary blink" data-i18n="formSubmit">Beratung anfragen</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a href="#top" class="brand footer-brand" aria-label="CGL home">
+            <span class="brand-mark">C</span>
+            <span class="brand-text">
+              <strong>CGL CHIRURGIE</strong>
+              <small data-i18n="brandLabel">Chirurgische Praxis</small>
+            </span>
+          </a>
+        </div>
+
+        <div>
+          <h3 data-i18n="footerTreatments">Leistungen</h3>
+          <ul>
+            <li><a href="#treatments" data-i18n="footerTreatment1">Hand- &amp; Fußchirurgie</a></li>
+            <li><a href="#treatments" data-i18n="footerTreatment2">Ambulante Operationen</a></li>
+            <li><a href="#treatments" data-i18n="footerTreatment3">Unfallchirurgie</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 data-i18n="footerInfo">Praxisinfos</h3>
+          <ul>
+            <li><a href="#process" data-i18n="footerInfo1">Vorgehen</a></li>
+            <li><a href="#results" data-i18n="footerInfo2">Ergebnisse</a></li>
+            <li><a href="#contact" data-i18n="footerInfo3">Kontakt</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 data-i18n="footerContact">Kontakt</h3>
+          <ul>
+            <li><a href="tel:+496123456789">+49 6123 45 67 89</a></li>
+            <li><a href="mailto:info@chirurgische-praxis.net">info@chirurgische-praxis.net</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <span>© <span id="year"></span> CGL Chirurgie. <span data-i18n="rights">Alle Rechte vorbehalten.</span> · Demo concept by Apexclusive</span>
+        <span data-i18n="footerNote">Demo-Website für eine hochwertige Praxis-Präsenz.</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
